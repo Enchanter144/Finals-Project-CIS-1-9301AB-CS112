@@ -1,5 +1,6 @@
 public class Book {
-    //this is a class(template) that defines object called "Book"
+    //this is the Data Set
+    //this is also a class(template) that defines object called "Book"
 
     //Initialize attributes
     String title = "";
