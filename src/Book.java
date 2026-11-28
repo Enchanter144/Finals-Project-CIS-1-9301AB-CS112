@@ -20,6 +20,8 @@ public class Book {
     //The actual Array, "bookInventory" is the name of the array, the array uses the attributes of "Book"
     public static Book[] bookInventory = {//stores the created object
             //makes a new object, this constructor is for [Object creation]
+            //DO NOT USE FIXED INDEX POINTER, assume that any book can be removed and added at any time
+            //i will add/delete more books later to check (this is extra points for our team i imagine)
 
             //use AI if you don't feel like manually inserting new variables to each index (if you will, make sure the format is the same)
             new Book("Fiction", "Star Wars", 3),//index0
