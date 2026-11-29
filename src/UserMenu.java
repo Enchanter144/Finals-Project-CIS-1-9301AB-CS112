@@ -11,5 +11,6 @@ public static int printSelection(Scanner kbd){
     int userChoice = Integer.parseInt(kbd.nextLine());
     return userChoice;//use this as the deciding factor whether they are calling your class
     //IE; if user inputs "1" then they are calling "BorrowBook", if 2 they are calling "ReturnBook" and etc
+    //This has already been implemented in the main method, go look at that instead
 }
 }
