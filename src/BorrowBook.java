@@ -170,7 +170,7 @@ public class BorrowBook {
         String[] statuses = getStatuses(books);
         System.out.println(category + " Books:");
         for (int i = 0; i < books.length; i++) {
-            System.out.println((i + 1) + ". " + books[i].title + " - " + statuses[i]);
+            System.out.println((i + 1) + ". " + books[i].title + " - " + statuses[i] + " " + books[i].amountAvailable);
         }
         // Stop early if every book in this category is taken (otherwise the user would be stuck)
         boolean anyAvailable = false;
