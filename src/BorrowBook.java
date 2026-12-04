@@ -1,3 +1,8 @@
+/*
+Library Management System: Borrow Book
+Programmer: Eroh Wynd Cudia
+*/
+
 import java.util.Scanner;
 
 // ==========================================================
@@ -21,11 +26,6 @@ public class BorrowBook {
             total += Book.bookInventory[i].amountAvailable;
         }
         return total;
-    }
-
-    // Entry point called from the main method (case 1)
-    public static void run() {
-        borrowBook(new Scanner(System.in));
     }
 
     // Same thing, but reuses the Scanner the main method already opened

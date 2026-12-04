@@ -1,14 +1,31 @@
+/*
+Library Management System: Search Books
+Programmer: Junee R. Bae
+
+Input: input book name
+
+Process:
+1. accept book title entered by user.
+2. search "library inventory" for matching book titles.
+3. prioritize exact title over partial title.
+4. if no exact match is found, gets all books whose titles
+   contain the user's input.
+5. search "borrowing records" for matching book titles.
+6. store index of matching records.
+7. display the matching books, their categories and available quantity.
+8. display the corresponding borrowing records.
+
+Output: Display book information
+*/
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
 
 public class SearchBook {
-    public static void run() {
+    public static void run(Scanner kbd) {
 
         displayInstructions();
-
-        Scanner kbd = new Scanner(System.in);
 
         //initialize variable input as String
         String input = kbd.nextLine().trim();
@@ -20,7 +37,6 @@ public class SearchBook {
         }
 
         //both of these use the same method logic, just diff names,
-        // these are technically not necessary since we can just keep calling the methods, but it's not good for the cpu
         //stores the results of the method (which is to find any/all matching book title to what the user inputted)
         List<Book> matches = findMatches(input);
         List<Integer> borrowedIndexNumber = findBorrowMatches(input);

@@ -24,8 +24,8 @@ import java.util.Scanner;
 
 public class CheckAvailableBooks {
 
-    public static void run() {
-        Scanner kbd = new Scanner(System.in);
+    public static void run(Scanner kbd) {
+
 
         // 1. Retrieve categories dynamically using the method from BorrowBook
         String[] categories = BorrowBook.getCategories();

@@ -1,11 +1,11 @@
+/*
+Library Management System: Return Book
+Programmer: Carl Angelo Paglinawan
+ */
+
 import java.util.*;
 
 public class ReturnBook {
-
-    // Entry point called from the main method (case 2)
-    public static void run() {
-        returnBook(new Scanner(System.in));
-    }
 
     // Same thing, but reuses the Scanner the main method already opened
     public static void run(Scanner kbd) {
